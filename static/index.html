@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>真相倒數13秒</title><link rel="stylesheet" href="/static/style.css"></head>
+<body>
+<main id="app">
+  <section id="home" class="home screen">
+    <div class="home-art"></div><div class="home-vignette"></div>
+    <div class="home-copy"><div class="eyebrow"><span class="live-dot"></span> INTERROGATION FILE / 013</div>
+    <div class="title-num" aria-hidden="true">13</div>
+    <h1>真相倒數<span>13</span>秒</h1><p class="subheading">THIRTEEN QUESTIONS</p>
+    <div class="line"></div><p class="tagline">在謊言的盡頭，她會說出真相嗎？</p>
+    <div id="key-panel" class="key-panel" hidden><label for="api-key">Groq API Key（使用自己的額度）</label><input id="api-key" type="password" placeholder="gsk_…" autocomplete="off" spellcheck="false" maxlength="200"><p>僅在本次頁面使用，不儲存。<a href="https://console.groq.com/keys" target="_blank" rel="noopener noreferrer">免費取得 API Key ↗</a></p></div><button class="primary home-start" id="play">開始遊玩 <span>→</span></button><p class="home-hint">AI 文字審訊遊戲　/　單一案件　/　13 次問話</p></div>
+    <div class="home-footer"><span>虛構案件 · 請勿輸入個人資料</span><span id="home-mode">AI INTERROGATION</span></div>
+  </section>
+  <section id="game" class="game screen" hidden>
+    <div class="room"><div id="room-art" class="room-art" data-expression="sad"></div><div class="room-overlay"></div></div>
+    <header class="topbar"><button id="back" class="quiet" aria-label="回主選單">← <span>主選單</span></button><div class="top-title">真相倒數<span>13</span>秒 <small>審訊室</small></div><div class="turn-counter"><small>剩餘問話</small><strong id="remaining">13</strong><span>/ 13</span></div></header>
+    <div id="mode" class="mode" hidden>離線測試模式 · 非 AI</div>
+    <button id="evidence-toggle" class="evidence-toggle" aria-expanded="false" aria-controls="drawer"><span class="folder">▱</span> 案件資料 <span class="chevron">›</span></button>
+    <div id="evidence-tip" class="evidence-tip" hidden><span>建議先查看案件資料!</span><button id="tip-close" class="icon" type="button" aria-label="關閉案件資料提示">×</button></div>
+    <aside id="drawer" class="drawer" aria-label="案件資料" hidden><div class="drawer-header"><div><small>CASE FILE / 013</small><h2>案件資料</h2></div><button id="drawer-close" class="icon" aria-label="關閉側欄">×</button></div><p>五項可查閱資料 · 不消耗問話</p><div id="evidence-list"></div></aside>
+    <div class="subject-label"><span class="live-dot"></span><div><strong>受訊問人</strong><small>死者的母親</small></div></div>
+    <section class="dialogue" aria-label="目前對話">
+      <div class="dialogue-head"><div class="speaker"><span class="mark"></span> 母親</div><button id="history-button" class="quiet">審訊紀錄 <span>≡</span></button></div>
+      <div id="last-question" class="last-question" hidden></div><div id="reply" class="reply" aria-live="polite"></div>
+      <form id="ask-form"><label for="question" class="sr-only">輸入問題</label><div class="input-wrap"><textarea id="question" maxlength="50" rows="2" placeholder="輸入你想問的問題……" autocomplete="off" required></textarea><span id="count">0 / 50</span></div><button id="send" class="primary" type="submit">問話 <span>→</span></button></form>
+      <div class="dialogue-footer"><span>Enter 送出　·　每次問話消耗一次機會</span><span id="status" role="status"></span></div>
+    </section>
+  </section>
+  <div id="modal" class="modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title"><div class="modal-panel"><button id="modal-close" class="icon modal-close" aria-label="關閉視窗">×</button><div id="modal-type" class="eyebrow">CASE / 013</div><h2 id="modal-title"></h2><div id="modal-body" class="modal-body"></div><div id="modal-actions" class="modal-actions"></div></div></div>
+  <section id="ending" class="ending screen" hidden><div class="ending-inner"><div class="eyebrow">INTERROGATION / CLOSED</div><h2 id="end-title"></h2><div class="line"></div><p id="end-meta"></p><article id="story" hidden><h3>故事真相</h3><div id="story-text"></div></article><div class="end-actions"><button id="replay" class="primary">重新審訊 <span>↻</span></button><button id="end-home" class="secondary">回主選單</button></div></div></section>
+  <div id="toast" role="status" hidden></div>
+</main><script src="/static/game.js"></script></body></html>

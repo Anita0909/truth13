@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: truth13
+    runtime: python
+    plan: free
+    buildCommand: python -m compileall -q app.py engine.py case_data.py facts.py
+    startCommand: python app.py --public --host 0.0.0.0 --no-browser
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.12.8"

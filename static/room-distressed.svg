@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-label="低光的審訊室和坐在桌後的母親，原創向量插畫">
+<defs>
+<linearGradient id="wall" x2="0" y2="1"><stop stop-color="#10151f"/><stop offset="1" stop-color="#2b3139"/></linearGradient>
+<radialGradient id="light"><stop stop-color="#e1d4c3" stop-opacity=".22"/><stop offset="1" stop-color="#bfc9d3" stop-opacity="0"/></radialGradient>
+<linearGradient id="face" x2="1" y2="1"><stop stop-color="#d6b2a0"/><stop offset=".6" stop-color="#af8c81"/><stop offset="1" stop-color="#765e60"/></linearGradient>
+<linearGradient id="hair" x2="1" y2="1"><stop stop-color="#4a4146"/><stop offset=".5" stop-color="#302e38"/><stop offset="1" stop-color="#20222c"/></linearGradient>
+<linearGradient id="coat" x2="1" y2="1"><stop stop-color="#69706e"/><stop offset=".5" stop-color="#485256"/><stop offset="1" stop-color="#252c35"/></linearGradient>
+<linearGradient id="desk" x2="0" y2="1"><stop stop-color="#55535a"/><stop offset="1" stop-color="#292e38"/></linearGradient>
+<linearGradient id="glass" x2="1" y2="1"><stop stop-color="#222b37"/><stop offset="1" stop-color="#121923"/></linearGradient>
+<radialGradient id="vignette"><stop offset=".45" stop-color="#080d17" stop-opacity="0"/><stop offset="1" stop-color="#070b12" stop-opacity=".77"/></radialGradient>
+</defs>
+<path fill="url(#wall)" d="M0 0h1600v1000H0z"/>
+<path d="M0 120 260 208v557L0 1000M1600 120l-260 88v557l260 235" fill="#161d28"/>
+<path d="M260 208h1080v557H260z" fill="#343c45" stroke="#131b26" stroke-width="3"/>
+<path d="M260 463h1080M260 702h1080M560 208v557M1040 208v557" stroke="#232b35" stroke-width="2" opacity=".6"/>
+<path d="M278 244h365v235H278z" fill="#151d27" stroke="#68717b" stroke-width="7"/><path d="M291 258h339v207H291z" fill="url(#glass)"/>
+<path d="m300 458 144-199h33L333 458M371 458l143-199h12L383 458" fill="#d5e3eb" opacity=".04"/>
+<path d="M1034 242h263v341h-263z" fill="#282e38" stroke="#161d26" stroke-width="6"/><path d="M1057 266h217v293h-217z" fill="#323c46"/><path d="M1065 523h18v4h-18" stroke="#959296" stroke-width="3"/>
+<path d="M0 765h1600v235H0z" fill="#20252e"/>
+<ellipse cx="800" cy="335" rx="550" ry="510" fill="url(#light)"/>
+<path d="M795 0h10v83h-10z" fill="#0c111a"/><path d="M695 106q105-50 210 0l-19 32H714z" fill="#191d25"/><ellipse cx="800" cy="138" rx="86" ry="10" fill="#cfc6b7" opacity=".72"/><path d="M714 145 475 746h650L886 145" fill="#cfd2cd" opacity=".035"/>
+<!-- chair and silhouette -->
+<path d="M647 532q153-64 306 0l48 236H603z" fill="#202631" stroke="#141c26" stroke-width="6"/>
+<!-- torso -->
+<path d="M681 564q-42 18-87 69-37 48-62 132l54 62h428l54-62q-23-84-62-132-48-51-89-69l-67-23h-100z" fill="url(#coat)" stroke="#242b33" stroke-width="4"/>
+<path d="m730 551 70 122 72-122 20 14-14 268H720l-13-268z" fill="#ad9e96"/><path d="M732 554l68 120-51 159h-51l-8-253zM869 554l-69 120 52 159h51l8-253z" fill="#535e60" stroke="#353d44" stroke-width="3"/>
+<path d="M679 580l-31 94 48 37-37 91M919 580l32 94-48 37 37 91" fill="none" stroke="#7b8584" stroke-opacity=".38" stroke-width="3"/>
+<path d="M751 505v61q50 54 100 0v-61z" fill="url(#face)" stroke="#785c5f" stroke-width="3"/><path d="M754 531q45 31 94 0v25q-47 18-94-4" fill="#725b5e" opacity=".38"/>
+<!-- hair behind -->
+<path d="M691 346q-8-109 64-146 83-44 146 25 37 42 29 124l-1 118q-3 73-49 122l-28-48-102 2-38 47q-47-48-47-120z" fill="url(#hair)" stroke="#23252f" stroke-width="5"/>
+<!-- ears and face -->
+<path d="M715 385q-24-19-26 10-1 28 26 38M885 385q24-19 26 10 1 28-26 38" fill="#a48279" stroke="#735b60" stroke-width="3"/>
+<path d="M718 331q7-58 77-70 76 8 88 66l1 82q-6 68-49 105-21 18-35 19-16-1-37-19-43-38-48-105z" fill="url(#face)" stroke="#735b60" stroke-width="3"/>
+<!-- eyes brows -->
+<path d="M732 382q20-2 50-18M818 364q29 16 51 18" stroke="#554247" stroke-width="6" fill="none" stroke-linecap="round"/>
+<path d="M731 394q23-7 49 2-23 6-49-2M820 396q25-9 49-2-24 8-49 2" fill="#bca39c" stroke="#49383e" stroke-width="3"/>
+<ellipse cx="755" cy="393" rx="7" ry="4.5" fill="#3e3940"/><ellipse cx="844" cy="393" rx="7" ry="4.5" fill="#3e3940"/><circle cx="753" cy="393" r="1.3" fill="#e2d0c5"/><circle cx="842" cy="393" r="1.3" fill="#e2d0c5"/>
+<path d="M734 407q19 5 37 3M829 410q19 2 37-3M730 418q7 3 13 3M859 418q7 0 12-3" fill="none" stroke="#71545a" stroke-width="2" opacity=".58"/>
+<path d="M800 397l-7 40 11 4 9-3" stroke="#88676a" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="M783 478q16-17 34 0-18-5-34 0" stroke="#794c55" stroke-width="3" stroke-linecap="round" fill="#91616a"/><path d="M788 485q11 4 24 0" stroke="#a37b7e" stroke-width="2" fill="none"/><path d="M747 407q-4 25-12 42M852 407q5 25 12 41" stroke="#d0c1c4" stroke-width="3" fill="none" opacity=".66" stroke-linecap="round"/><ellipse cx="735" cy="451" rx="3.5" ry="5" fill="#dbd1d1" opacity=".65"/><ellipse cx="864" cy="449" rx="3" ry="4.5" fill="#dbd1d1" opacity=".55"/>
+<path d="M728 442q2 24 11 35M870 441q-2 24-10 34" stroke="#84676a" stroke-width="2" fill="none" opacity=".42"/>
+<!-- front fringe -->
+<path d="M706 374q-27-96 21-148 29-30 74-28 54 2 84 39 35 43 14 137l-17 58q-7-39-5-74-34-17-71-84-15 52-86 78l-1 76z" fill="url(#hair)" stroke="#282731" stroke-width="4"/>
+<path d="M800 217q-35 69-85 105M806 226q18 76 74 119M769 218q-54 55-59 117M843 229q45 44 52 99M706 430q-1 79 28 116M897 428q2 80-28 116" fill="none" stroke="#6a5b60" stroke-width="3" opacity=".44" stroke-linecap="round"/>
+<path d="M715 414q-6 77 22 130l-17 37q-35-38-37-104zM885 414q6 77-22 130l17 37q35-38 37-104z" fill="#31313b"/>
+<!-- arms and hands -->
+<path d="M646 661q-28 51-44 103l136 33 20-44-89-44zM954 661q28 51 44 103l-136 33-20-44 89-44z" fill="url(#coat)" stroke="#343b44" stroke-width="4"/>
+<path d="M731 754q28-12 48 8l26 21q7 9-7 13l-31-10 28 18q5 7-4 10l-34-17q2 9-7 10l-24-11-13-17zM869 754q-28-12-48 8l-26 21q-7 9 7 13l31-10-28 18q-5 7 4 10l34-17q-2 9 7 10l24-11 13-17z" fill="#b28f84" stroke="#775e63" stroke-width="2"/>
+<!-- desk foreground -->
+<path d="M380 814h840l380 186H0z" fill="url(#desk)" stroke="#171d27" stroke-width="5"/>
+<path d="M385 816h830" stroke="#96919a" stroke-opacity=".55" stroke-width="3"/>
+<path d="M1069 825l132 0 77 42h-155z" fill="#888a87" opacity=".38"/><path d="M1091 834h104m-91 7h103m-90 8h97" stroke="#262b32" stroke-width="2" opacity=".7"/>
+<path d="M547 846l94-12 40 22-89 19z" fill="#303640" stroke="#181d26" stroke-width="2"/>
+<path d="M0 0h1600v1000H0z" fill="url(#vignette)"/>
+</svg>
